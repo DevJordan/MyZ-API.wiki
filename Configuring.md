@@ -31,9 +31,13 @@ All of those are managed via. command though (with the exception of locales, of 
 # Lingo
 When it comes to configuring, you'll have to know the lingo that I'm using. There are only a few, so stay with me.
 1. String: This is any word or phrase, such as "MyZ" or "I love zombies".
+
 2. Integer: This is a number, positive or negative, that does not contain a decimal point (ie. 42, or -69)
+
 3. Double: This is similar to an integer, but may contain a decimal point (like 42.24, or -69.96)
+
 4. List: This is, well, exactly what it sounds like. To add entries to a list, it must be in a very specific format. See the example below.
+
 > example_list:
 
 > \- Apple
@@ -43,6 +47,7 @@ When it comes to configuring, you'll have to know the lingo that I'm using. Ther
 > \- Potato
 
 As you can see, each element in a list must begin with a "dash space" ("- ").
+
 5. Boolean: Boolean values can take on one of two values; true or false. It's just a yes or no option.
 
 ***
