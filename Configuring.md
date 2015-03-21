@@ -36,11 +36,11 @@ When it comes to configuring, you'll have to know the lingo that I'm using. Ther
 4. List: This is, well, exactly what it sounds like. To add entries to a list, it must be in a very specific format. See the example below.
 > example_list:
 
-> - Apple
+> \- Apple
 
-> - Tomato
+> \- Tomato
 
-> - Potato
+> \- Potato
 
 As you can see, each element in a list must begin with a "dash space" ("- ").
 5. Boolean: Boolean values can take on one of two values; true or false. It's just a yes or no option.
