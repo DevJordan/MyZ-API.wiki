@@ -17,7 +17,7 @@ Otherwise, each configuration file is categorized by the contents it holds. Each
 * [spawn_regions.yml](https://github.com/JordanSicherman/MyZ-API/wiki/Setting-Up-(Spawn-Regions)): This is also managed via. command and is the central storage location of mob spawn flag regions.
 * [spawns.yml](https://github.com/JordanSicherman/MyZ-API/wiki/Setting-Up-(Spawns)): This file is managed via. command and holds all the spawns in the worlds.
 * [SQL.yml](https://github.com/JordanSicherman/MyZ-API/wiki/Configuring-(SQL)): A nice simple config file where you can setup MySQL connectivity.
-* [store.yml](https://github.com/JordanSicherman/MyZ-API/wiki/Setting-Up(MyZ-Store)): Accessed via. command to create MyZ stores.
+* [store.yml](https://github.com/JordanSicherman/MyZ-API/wiki/Setting-Up-(MyZ-Store)): Accessed via. command to create MyZ stores.
 
 There are also a few more places where MyZ stores data such as:
 * locales: This folder holds one locale file per language selectable in Minecraft. Players will automatically be sent messages from the locale specific to their client's language setting.
