@@ -47,3 +47,39 @@ The addons.yml file is where you'll find all the options of what specific featur
 
 ### death.become_zombie
 * Disabling this will disable the [undead](https://github.com/JordanSicherman/MyZ-API/wiki/Features-(Undead)) feature. Alternatively, you can set "always" to true to make players always become undead upon death (instead of only when infected).
+
+### enhance_furnaces
+* Enabling this will prevent multiple players from opening the same furnace simultaneously.
+
+### bandages
+* Disabling this will disable bandage healing (right-clicking with a bandage).
+
+### use_healing
+* Disabling this will disable the [healing system](https://github.com/JordanSicherman/MyZ-API/wiki/Features-%28Healing%29)).
+
+### reviving
+* Disabling this will prevent [ghosts](https://github.com/JordanSicherman/MyZ-API/wiki/Features-(Ghostbourne)) from being revived.
+
+### visibility
+* Disabling this will disable visibility. Instead, zombies will target players based on their current experience level.
+
+### bleeding
+* Disabling this will prevent players from [bleeding](https://github.com/JordanSicherman/MyZ-API/wiki/Features-%28Bleeding-&-Infection%29).
+
+### infection
+* Disabling this will disable [infection](https://github.com/JordanSicherman/MyZ-API/wiki/Features-%28Bleeding-&-Infection%29).
+
+### temperature
+* Disabling this will prevent [temperature](https://github.com/JordanSicherman/MyZ-API/wiki/Features-(Temperature)) from having any effect.
+
+### chests
+* Disabling this will prevent any existing MyZ chests to not restock, or disappear when empty.
+
+### scoreboard
+* Disabling this will disable the stats command.
+
+### hologram
+* Disabling this will prevent MyZ from creating holograms (ie. those that appear when an entity is killed). Instead, the notification will appear in the action bar.
+
+### npc
+* Disabling this will prevent combat NPCs from spawning on logout. Similarly, you can prevent them from turning into corpses upon death by disabling npc.corpses. If corpses are disabled, the combat NPC will just drop the player's items.
