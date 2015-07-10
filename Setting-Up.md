@@ -4,15 +4,17 @@
 
 ***
 
-MyZ is a large plugin, and as such, it takes awhile to set up. Also note that it isn't compatible with all versions of Minecraft. It only supports 1.7.10+. First things first, stick MyZ into your plugins folder, just like you would do for any other plugin. Next, ensure you have the proper dependencies to make MyZ work.
+MyZ is a large plugin, and as such, it takes awhile to set up. Also note that it isn't compatible with all versions of Minecraft. It only supports 1.7.10+. First things first, stick MyZ into your plugins folder, just like you would do for any other plugin. Next, ensure you have the proper (soft) dependencies to make MyZ work.
 
-If you're on 1.7.10, you'll need [this Libs Disguises](http://ci.md-5.net/job/LibsDisguises/361/). Otherwise, grab it from [here](https://www.dropbox.com/s/wvo12rjlanxxa7v/LibsDisguises.jar?dl=1). Regardless to your version, make sure you grab [ProtocolLib](http://ci.shadowvolt.com/job/ProtocolLib/).
+Note that these plugins are optional. You don't need to have them installed to have MyZ work, but they will unlock access to everything it has to offer! To install them manually, continue reading. Otherwise, you can simply execute the command "/MyZ optimize" from either console or OP and the proper versions will be downloaded automatically.
+
+If you're on 1.7.10, you'll need [this Libs Disguises](http://ci.md-5.net/job/LibsDisguises/361/). Otherwise, grab it from [here](http://www.psmc.ca:8080/job/LibsDisguises/). Regardless to your version, make sure you grab [ProtocolLib](http://ci.shadowvolt.com/job/ProtocolLib/).
 
 Once everything is in place in your plugins folder, start your server. You should be up and running, so stop your server and head in to your /plugins/MyZ folder.
 
 ***
 
-When you get there, you'll notice that there are a lot of files. MyZ has (at the time of writing this) 275 configurable options (not including the 163 locale strings for 54 different languages). As such, I have split them up into many different files. The only things you'll have to modify right now is the entry in config.yml, so open it up.
+When you get there, you'll notice that there are a lot of files. MyZ has (at the time of writing this) 316 configurable options (not including the 208 locale strings for 54 different languages). As such, I have split them up into many different files. The only things you'll have to modify right now is the entry in config.yml, so open it up.
 
 ***
 
@@ -23,7 +25,7 @@ I'll go into more detail on configuring MyZ in a later wiki page, but for now, a
 
 > - world
 
-If English isn't your first language, change the language option to reflect the locale code of your language. At the time of writing this, MyZ only has pre-written locale files for English, Chinese and Pirate Speak.
+If English isn't your first language, change the language option to reflect the locale code of your language. At the time of writing this, MyZ has pre-written locale files for English, Chinese, Pirate Speak, German, French and Spanish.
 
 But to get MyZ working properly, you'll need to add any worlds you want to enable MyZ on to the list. By default, MyZ is only enabled in the world named "world". If, for example, you wanted to enable it in "MyZ" and "Zombies R Best", this is what you'd make the config read:
 
@@ -44,10 +46,12 @@ These files are typically managed via. command:
 * spawn_regions.yml
 * spawns.yml
 * store.yml
+* blocks.yml
 
 That only leaves:
 * achievements.yml
 * addons.yml
+* effects.yml
 * config.yml
 * mob_settings.yml
 * settings.yml
