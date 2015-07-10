@@ -78,8 +78,17 @@ The addons.yml file is where you'll find all the options of what specific featur
 ### scoreboard
 * Disabling this will disable the stats command.
 
-### hologram
+### hologram.display
 * Disabling this will prevent MyZ from creating holograms (ie. those that appear when an entity is killed). Instead, the notification will appear in the action bar.
+
+### hologram.chat
+* Disabling this will prevent MyZ from using holographic (above head) chat. For this to be enabled, it must be set to true along with hologram.display.
 
 ### npc
 * Disabling this will prevent combat NPCs from spawning on logout. Similarly, you can prevent them from turning into corpses upon death by disabling npc.corpses. If corpses are disabled, the combat NPC will just drop the player's items.
+
+### followers
+* Followers are user-specific MyZ mobs that, once found in the world, may be tamed and trained. This is currently a planned addition.
+
+### block_protection
+* Disabling this will cause MyZ to not track any block changes in the world. Leaving it enabled will enable the block protection feature.
