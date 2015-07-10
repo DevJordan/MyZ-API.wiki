@@ -39,8 +39,14 @@ The mob_settings.yml file is where you'll find everything relating to specific M
 ### attribute.jump.multiplier
 * The jump multiplier of this mob, in percentage (ie. 1.05 is 105%).
 
+### attribute.leap.multiplier
+* The leap multiplier of this mob, in percentage. This is used when calculating how strongly a jumper type zombie will leap towards its target.
+
 ### babies
 * Whether or not the baby version of this mob will naturally spawn.
+
+### drops
+* The drops of this mob, not including any standard rotten flesh drops. This should not be configured manually, but instead, the "/MyZ drops" command should be used.
 
 ### pigman.explode.adult.amount
 * The number of babies that will be spawned when an adult pigman dies.
@@ -52,7 +58,7 @@ The mob_settings.yml file is where you'll find everything relating to specific M
 * The chance (as a percentage) of a zombie spawning with a certain type.
 
 ### zombie.subtype.crawler.chance
-* The chance that a zombie has of spawning as a crawler. Crawlers have a reduced speed (with target) metric of 0.75 (0.35 as a baby).
+* The chance that a zombie has of spawning as a crawler. Crawlers have a reduced speed (with target) metric of 75% (35% as a baby).
 
 ### guard.names
 * This is a list of names that a guard can spawn with. Its skin will reflect its name.
