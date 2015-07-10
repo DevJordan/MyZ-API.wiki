@@ -9,7 +9,9 @@ There's a lot to configure in MyZ and it takes quite awhile to get it all done. 
 Otherwise, each configuration file is categorized by the contents it holds. Each is rather self explanatory, but here they are:
 * [achievements.yml](https://github.com/JordanSicherman/MyZ-API/wiki/Configuring-(achievements)): This file can be manually added to add MyZ achievements (advised use through the [developer API](https://github.com/JordanSicherman/MyZ-API/wiki/Using-the-API))
 * [addons.yml](https://github.com/JordanSicherman/MyZ-API/wiki/Configuring-(addons)): Here, you can enable or disable specific features of MyZ.
+* [blocks.yml](https://github.com/JordanSicherman/MyZ-API/wiki/Configuring-(Blocks)): The blocks.yml file is managed via. command and in-world events to track any changed blocks (for block protection).
 * [chests.yml](https://github.com/JordanSicherman/MyZ-API/wiki/Setting-Up-(Chests)): This file is managed via. command. It holds all your lootsets and chest locations. Only modify this by hand if you know what you're doing.
+* [effects.yml](https://github.com/JordanSicherman/MyZ-API/wiki/Setting-Up-(Effects)): This file controls every potion effect that MyZ gives to players, whether it be on spawn, infection or bleeding damage.
 * [engineering.yml](https://github.com/JordanSicherman/MyZ-API/wiki/Setting-Up-(Engineering)): This file is also managed via. command. It's what holds all the engineering recipes.
 * [mob_settings.yml](https://github.com/JordanSicherman/MyZ-API/wiki/Configuring-(mob_settings)): Here you can configure each MyZ mob to your heart's content.
 * [ranks.yml](https://github.com/JordanSicherman/MyZ-API/wiki/Setting-Up-(Ranks)): This is managed via. command, housing the different elements of each rank in MyZ.
@@ -24,7 +26,7 @@ There are also a few more places where MyZ stores data such as:
 * schematics: Currently unused, this is a planned addition to MyZ for air drops.
 * userdata: In MyZ, every user has a significant amount of data tracked. Each user has their own folder, denoted by the Minecraft unique identifier. Inside their folder, you will find data for the achievements they've earned, their specific spawn kit, stats, skills, player state, and any tracked data from their current life.
 
-All of those are managed via. command though (with the exception of locales, of which there exists only a built-in English, Chinese and Pirate file (anyone willing to translate is very welcome to, in return for a free copy of MyZ Premium)).
+All of those are managed via. command though (with the exception of locales, of which there exists a built-in English, Chinese, German, French, Spanish and Pirate file (anyone willing to translate is very welcome to, in return for a free copy of MyZ Premium)).
 
 ***
 
