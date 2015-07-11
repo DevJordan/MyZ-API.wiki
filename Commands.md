@@ -23,8 +23,8 @@ All commands in MyZ are totally configurable. For the sake of this guide, I will
 * Pre-conditions: None
 * Description: Reloads each MyZ configuration file.
 
-## /MyZ spawn (#)
-* Permission: MyZ.play
+## /MyZ spawn [spawnpoint]
+* Permission: MyZ.play; if using the [spawnpoint] argument, the "MyZ.spawn.numbered" permission is required
 * Pre-conditions: Executor is a player that has not yet spawned
 * Description: Spawns the player into MyZ. If provided, the number argument (ie. "/MyZ spawn 3") will attempt to spawn the player at the given spawnpoint number. This command may fail if there are hostile players in close proximity to the spawnpoint and safespawn is enabled.
 
@@ -82,5 +82,64 @@ All commands in MyZ are totally configurable. For the sake of this guide, I will
 * Permission: MyZ.manager.chests
 * Pre-conditions: Executor is a player and holding an item
 * Description: Attempts to apply an equipment state to the item in the player's hand. Use <tab> to find all states. Will fail if state is not compatible with the item.
+
+## /MyZ stats [player] [page]
+* Permission: MyZ.stats; if using the [player] argument, the permission "MyZ.stats.other" is required
+* Pre-conditions: Executor is a player that has spawned and MyZ scoreboards are enabled
+* Description: Without any arguments (ie. "/MyZ stats"), this will toggle the scoreboard showing for the executor. With a page provided, it will show the specified page. With a player provided, it will show the specified player's stats on the specific page.
+
+## /MyZ rank <player> <rank>
+* Permission: MyZ.manager.rank
+* Pre-conditions: None
+* Description: Updates the player's rank to the given number.
+
+## /MyZ give string
+* Permission: OP
+* Pre-conditions: Executor is a player with an item in their hand
+* Description: Sends the executor the give string (ie. minecraft:dirt) for the item in the executor's hand. Mainly for use in the "commands" section of the shop.
+
+## /MyZ auto assign chests [coordinate] [coordinate]
+* Permission: MyZ.manager.chests
+* Pre-conditions: Executor is a player and MyZ chests are enabled with at least one lootset added on the server
+* Description: Without the coordinates specified, assigns random chest types to all chests in the loaded chunks. If coordinates are specified in the form of "x,z" "x,z" (setting two corners of a cuboid region), MyZ will scan the area in these bounds and fill all the chests found in the same fashion.
+
+## /MyZ userdata [player] <entry> <value>
+* Permission: MyZ.manager.userdata
+* Pre-conditions: None
+* Description: Without the player argument specified, the executor is treated as the target. Using tab to discover the <entry> value, set the target's stored value for the specified entry to a specific value.
+
+## /MyZ shop
+* Permission: MyZ.shop
+* Pre-conditions: Executor is a player and spawned
+* Description: Opens the MyZ shop for the executor
+
+## /MyZ manage regions
+* Permission: MyZ.manager.regions
+* Pre-conditions: Executor is a player
+* Description: Sets the executor to a manager of mob spawn regions. Managers are described below.
+
+## /MyZ points
+* Permission: MyZ.play
+* Pre-conditions: Executor is a player and spawned
+* Description: Outputs the Z Points of the executor in chat.
+
+## /MyZ friends [add/remove] [player]
+* Permission: MyZ.play
+* Pre-conditions: Executor is a player
+* Description: Without any arguments (ie. "/MyZ friends"), outputs the friends list of the executor in chat. Otherwise, adds the given player to the friends list (if "add" is specified) or removes the given player from the friends list (if "remove" is specified) from the executor.
+
+## /MyZ optimize
+* Permission: OP
+* Pre-conditions: None
+* Description: Automatically downloads all missing soft-dependencies for MyZ (ie. LibsDisguises, ProtocolLib, Skript, CrackShot)
+
+## /MyZ drop <zombie/pigman/giant/guard>
+* Permission: MyZ.manager.spawns
+* Pre-conditions: Executor is a player with an item in their hand
+* Description: Adds the item in the executor's hand to the drop table for the specified mob.
+
+***
+
+# Managers
 
 TODO
