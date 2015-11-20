@@ -26,5 +26,5 @@ At startup, MyZ will pull all values down from MySQL to flatfile. Since MyZ read
  * **host:** _127.0.0.1_ # The database hostname/IP.  
  * **port:** _3306_ # The database port number.  
  * **database:** _test_ # The database name.  
- * **reconnect_timeout:** _500_ # The time it should wait before reconnecting to the database on timeout.  
+ * **reconnect_timeout:** _500_ # The time it should wait before reconnecting to the database.  
  * **enabled:** _true_ # enable or disable all these options (true = enable / false = disable)
