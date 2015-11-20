@@ -19,3 +19,12 @@ At startup, MyZ will push all data that exists in flatfile to MySQL. This is a g
 * MySQL->Userdata
 
 At startup, MyZ will pull all values down from MySQL to flatfile. Since MyZ reads information at game time out of flatfile, this can be a good choice for multi-server MyZ environments.
+
+**sql:**  
+ * **username:** _root_ # The Username to connect to the database.  
+ * **password:** _alpine_ # The password to connect to the database.  
+ * **host:** _127.0.0.1_ # The database hostname/IP.  
+ * **port:** _3306_ # The database port number.  
+ * **database:** _test_ # The database name.  
+ * **reconnect_timeout:** _500_ # The time it should wait before reconnecting to the database on timeout.  
+ * **enabled:** _true_ # enable or disable all these options (true = enable / false = disable)
