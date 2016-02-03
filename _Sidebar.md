@@ -14,4 +14,3 @@
 
 [Compatible Plugins](https://github.com/JordanSicherman/MyZ-API/wiki/Compatibilities)
 
-[New Stuff :D](www.youtube.com)
