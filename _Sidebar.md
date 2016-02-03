@@ -13,3 +13,5 @@
 [Developer API](https://github.com/JordanSicherman/MyZ-API/wiki/Using-the-API)
 
 [Compatible Plugins](https://github.com/JordanSicherman/MyZ-API/wiki/Compatibilities)
+
+[New Stuff :D](www.youtube.com)
