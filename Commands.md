@@ -77,15 +77,14 @@ All commands in MyZ are totally configurable. For the sake of this guide, I will
 * Permission: MyZ.manager.chests
 * Pre-conditions: Executor is a player
 * Description: Gives the player the specific MyZ item requested as an argument. Use <tab> to see all available items.
+* Example: `/myz item get medical_bandage 64` (will give you 64 Medical Bandages)
 
 ## /MyZ item apply <state>
 * Permission: MyZ.manager.chests
 * Pre-conditions: Executor is a player and holding an item
 * Description: Attempts to apply an equipment state to the item in the player's hand. Use <tab> to find all states. Will fail if state is not compatible with the item.
 * More info on the diffrent "states"/"upgrades" can be found here: [Features (Engineering)](https://github.com/DevJordan/MyZ-API/wiki/Features-(Engineering))
-* Example: (holding wooden sword) /myz item apply sharpened:
-
-![](https://image.prntscr.com/image/WGa-HwvHRum-zKUV18_hdA.png)
+* Example: (holding wooden sword) `/myz item apply sharpened`
 
 ## /MyZ stats [player] [page]
 * Permission: MyZ.stats; if using the [player] argument, the permission "MyZ.stats.other" is required
