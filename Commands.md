@@ -17,6 +17,7 @@ All commands in MyZ are totally configurable. For the sake of this guide, I will
 * Permission: MyZ.manager.spawns
 * Pre-conditions: Executor is a player
 * Description: Sets the executor to a manager of spawnpoints. Managers are described below.
+* More information on the spawnpoints manager can be found here: [Setting Up (Spawns)](https://github.com/DevJordan/MyZ-API/wiki/Setting-Up-(Spawns))
 
 ## /MyZ reload config
 * Permission: MyZ.manager.config
@@ -32,6 +33,7 @@ All commands in MyZ are totally configurable. For the sake of this guide, I will
 * Permission: MyZ.manager.engineer
 * Pre-conditions: Executor is a player and enhanced_anvils are enabled
 * Description: Sets the executor to a manager of engineer (enhanced anvils) recipes. Managers are described below.
+* More information on the engineer manager can be found here: [Setting Up (Engineering)](https://github.com/DevJordan/MyZ-API/wiki/Setting-Up-(Engineering))
 
 ## /MyZ reload userdata
 * Permission: MyZ.manager.config
@@ -47,6 +49,7 @@ All commands in MyZ are totally configurable. For the sake of this guide, I will
 * Permission: MyZ.manager.chests
 * Pre-conditions: Executor is a player
 * Description: Sets the executor to a manager of chests. Managers are described below.
+* More information on the chests manager can be found here: [Setting Up (Chests)](https://github.com/DevJordan/MyZ-API/wiki/Setting-Up-(Chests))
 
 ## /MyZ manage chat prefix
 * Permission: MyZ.manager.chat
