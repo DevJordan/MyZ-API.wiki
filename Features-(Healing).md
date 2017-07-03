@@ -19,3 +19,19 @@ The friend-healing method is a multi-step process that requires a number of mate
 The entire process is time-sensitive. Failure to complete in time will force you to restart. Once completed, the player that was healed will have a small cooldown time until they can be healed again.
 
 If you just want to check on a player, you can right click them with shears to get information about their health.
+
+# Bandages:
+
+Bandages can be "upgraded" by combining a bandage with antiseptic, ointment or medicine:
+
+**Sterile Bandage**
+<br>
+![](https://image.prntscr.com/image/S7EHuiGZRmyftK2p-mfQ7g.png)
+
+**Clean Bandage**
+<br>
+![](https://image.prntscr.com/image/mbd3iNZeQheRX-0rQtGCVw.png)
+
+**Medical Bandage**
+<br>
+![](https://image.prntscr.com/image/azbducb2T3_F-ESpDskftA.png)
