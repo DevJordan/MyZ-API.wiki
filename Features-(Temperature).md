@@ -32,4 +32,4 @@ Temperature can be monitored by use of the thermometer (compass). If its needle 
 ***
 
 **Please note:**
-Although the temperature feature works, it's very derpy right now, TeeePeee is working constantly working on improving it but due to the feature being VERY complex it's taking sometime to get right, I recommend trying out MyZ with temperature enabled first, if you find it too difficult then there is nothing wrong with disabling it. :)
+Although the temperature feature works, it's very derpy right now, TeeePeee is constantly working on improving it but due to the feature being VERY complex it's taking sometime to get right, I recommend trying out MyZ with temperature enabled first, if you find it too difficult then there is nothing wrong with disabling it. :)
